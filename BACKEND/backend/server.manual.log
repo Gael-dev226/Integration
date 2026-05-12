@@ -1,0 +1,3 @@
+◇ injected env (0) from .env // tip: ⌘ override existing { override: true }
+Serveur demarre sur http://localhost:8000
+Connecté à la base de données MySQL
